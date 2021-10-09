@@ -21,3 +21,5 @@
 Based on SSP1-RE, 420 urban areas across world regions are represented in the urban level emission scenarios in total. 
 
 The table for Asia and Pacific Countries excludes urban areas in China and SAARC that are provided separately.  
+
+Source: Siir Kilkis
