@@ -16,6 +16,8 @@
 
 [Latin America](https://datawrapper.dwcdn.net/hfOVL/1/)
 
-Based on SSP1-RE, 420 urban areas across world regions are represented in the urban level emission scenarios in total. The table for Asia and Pacific Countries excludes urban areas in China and SAARC that are provided separately.  
-
 [North America](https://datawrapper.dwcdn.net/XrPfm/2/)
+
+Based on SSP1-RE, 420 urban areas across world regions are represented in the urban level emission scenarios in total. 
+
+The table for Asia and Pacific Countries excludes urban areas in China and SAARC that are provided separately.  
